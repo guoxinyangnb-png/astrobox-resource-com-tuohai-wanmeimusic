@@ -1,0 +1,57 @@
+{
+  "item": {
+    "id": "com.tuohai.wanmeimusic",
+    "restype": "quick_app",
+    "name": "完美网易云",
+    "description": "免费！原版基础上添加了随机播放！和歌词和下载功能，且支持更改字体大小和主题功能，适配小米手表 S5 46mm、Redmi Watch 6。\n播放页底栏改为 4 个按钮：喜欢 / 顺序·随机 / 音量 / 更多随机模式显示红色交叉箭头，顺序模式显示白色双箭头；点击后会弹出「随机播放」或「顺序播放」提示，重启 App 后仍会保留模式设置。随机播放会从当前已选歌单中取歌；对于分页歌单，会跨页随机选取，并避开当前正在播放的歌曲；在随机模式下按上一首，会按随机历史回退到上一首随机到的歌曲。「更多」菜单的「搜索歌曲」下方新增「关于」。关于页包含 by 拓海，并写明感谢 GitHub 开源作者 Cookie-Zalea，页面还附有项目地址和「已适配小米手表 S5 46mm · 右滑返回」。按 S5 46mm 的 480×480 方屏调整了播放页底栏宽度和关于页排版，designWidth 保持 480。",
+    "preview": [
+      "media/10740.png",
+      "media/10742.png",
+      "media/10741.png",
+      "media/10743.png"
+    ],
+    "icon": "media/10739.png",
+    "cover": "media/10738.png",
+    "author": [
+      {
+        "name": "guoxinyang",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "QQ群（答案雷军）",
+      "url": "https://qun.qq.com/universal-share/share?ac=1&authKey=RgoDakPv1ksPUapIRs5mQ5I6xRbh0mesB3zXecZSRBXIW1zlCAjGQ3vgy9LG2B4Ki&busi_data=eyJncm91cENvZGUiOiIxMTIxNDU0ODQ5IiwidG9rZW4iOiIvdjVzb244dHY2ckZFOFhPelRGVlJYR2NUZ2c2dWVpTWRIK0xPckpqaGkxemdNWENGeXlQK3Y0VThPTFNVTnJYIiwidWluIjoiMjk0MzcwMTU4OSJ9&data=ngnEf9WIJQmRNFthjMTd9IbmjPWBiD_ia79OemcC3MkK-4Ephz04cn9ph2aW-3kUDs4-TSeWakC7NWD2De4qhQ&svctype=4&tempid=h5_group_info",
+      "icon": "chat-circle"
+    }
+  ],
+  "downloads": {
+    "xmrw5xring": {
+      "version": "1.0",
+      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.0.rpk",
+      "versionCode": 100
+    },
+    "xmrw5": {
+      "version": "1.0",
+      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.0.rpk",
+      "versionCode": 100
+    },
+    "xmrw6": {
+      "version": "1.0",
+      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.0.rpk",
+      "versionCode": 100
+    },
+    "xmws5": {
+      "version": "1.0",
+      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.0.rpk",
+      "versionCode": 100
+    },
+    "xmws4": {
+      "version": "1.0",
+      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.0.rpk",
+      "versionCode": 100
+    }
+  },
+  "ext": {}
+}
