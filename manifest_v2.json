@@ -3,7 +3,7 @@
     "id": "com.tuohai.wanmeimusic",
     "restype": "quick_app",
     "name": "完美网易云",
-    "description": "免费！原版基础上添加了随机播放！和歌词和下载功能，且支持更改字体大小和主题功能，适配小米手表 S5 46mm、Redmi Watch 6。",
+    "description": "重大更新1.2支持睡眠定时，批量下载\n\n在小米手表上搜索、下载并播放网易云音乐，支持全歌单随机、歌词偏移、睡眠定时、主题模式、本地收藏、播放队列与批量下载；适配小米手表 S5 46mm、Redmi Watch 6",
     "preview": [
       "media/10872.png",
       "media/10873.png",
@@ -24,33 +24,63 @@
       "title": "QQ群（答案雷军）",
       "url": "https://qun.qq.com/universal-share/share?ac=1&authKey=RgoDakPv1ksPUapIRs5mQ5I6xRbh0mesB3zXecZSRBXIW1zlCAjGQ3vgy9LG2B4Ki&busi_data=eyJncm91cENvZGUiOiIxMTIxNDU0ODQ5IiwidG9rZW4iOiIvdjVzb244dHY2ckZFOFhPelRGVlJYR2NUZ2c2dWVpTWRIK0xPckpqaGkxemdNWENGeXlQK3Y0VThPTFNVTnJYIiwidWluIjoiMjk0MzcwMTU4OSJ9&data=ngnEf9WIJQmRNFthjMTd9IbmjPWBiD_ia79OemcC3MkK-4Ephz04cn9ph2aW-3kUDs4-TSeWakC7NWD2De4qhQ&svctype=4&tempid=h5_group_info",
       "icon": "chat-circle"
+    },
+    {
+      "title": "GitHub原开源项目",
+      "url": "https://github.com/Cookie-Zalea/NetEase-Cloud-Music-Search",
+      "icon": "github-logo"
+    },
+    {
+      "title": "网易云（强制登录）",
+      "url": "https://y.music.163.com/m/",
+      "icon": "music-notes-simple"
     }
   ],
   "downloads": {
     "xmrw5xring": {
-      "version": "1.0",
-      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.0.rpk",
-      "versionCode": 100
+      "version": "1.2",
+      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.2.rpk",
+      "versionCode": 120
     },
     "xmrw5": {
-      "version": "1.0",
-      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.0.rpk",
-      "versionCode": 100
+      "version": "1.2",
+      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.2.rpk",
+      "versionCode": 120
     },
     "xmrw6": {
-      "version": "1.0",
-      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.0.rpk",
-      "versionCode": 100
+      "version": "1.2",
+      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.2.rpk",
+      "versionCode": 120
     },
     "xmws5": {
-      "version": "1.0",
-      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.0.rpk",
-      "versionCode": 100
+      "version": "1.2",
+      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.2.rpk",
+      "versionCode": 120
     },
     "xmws4": {
-      "version": "1.0",
-      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.0.rpk",
-      "versionCode": 100
+      "version": "1.2",
+      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.2.rpk",
+      "versionCode": 120
+    },
+    "xmws541": {
+      "version": "1.2",
+      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.2.rpk",
+      "versionCode": 120
+    },
+    "xmws441": {
+      "version": "1.2",
+      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.2.rpk",
+      "versionCode": 120
+    },
+    "xmws4xring": {
+      "version": "1.2",
+      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.2.rpk",
+      "versionCode": 120
+    },
+    "xmws3": {
+      "version": "1.2",
+      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.2.rpk",
+      "versionCode": 120
     }
   },
   "ext": {}
