@@ -3,12 +3,12 @@
     "id": "com.tuohai.wanmeimusic",
     "restype": "quick_app",
     "name": "完美网易云",
-    "description": "重大更新1.2支持睡眠定时，批量下载\n\n在小米手表上搜索、下载并播放网易云音乐，支持全歌单随机、歌词偏移、睡眠定时、主题模式、本地收藏、播放队列与批量下载；适配小米手表 S5 46mm、Redmi Watch 6",
+    "description": "更完美的网易云，在小米手表上搜网易云歌曲，直接听、看歌词、下载到本地都行。能随机播放整个歌单，也能设睡眠定时、换主题，喜欢听的可以收藏起来。小米手表 S5 46mm 和 Redmi Watch 6 都能装",
     "preview": [
-      "media/10872.png",
-      "media/10873.png",
-      "media/10874.png",
-      "media/10875.png"
+      "media/11176.png",
+      "media/11177.png",
+      "media/11174.png",
+      "media/11175.png"
     ],
     "icon": "media/10739.png",
     "cover": "media/10738.png",
@@ -29,58 +29,107 @@
       "title": "GitHub原开源项目",
       "url": "https://github.com/Cookie-Zalea/NetEase-Cloud-Music-Search",
       "icon": "github-logo"
-    },
-    {
-      "title": "网易云（强制登录）",
-      "url": "https://y.music.163.com/m/",
-      "icon": "music-notes-simple"
     }
   ],
   "downloads": {
     "xmrw5xring": {
-      "version": "1.2",
-      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.2.rpk",
-      "versionCode": 120
+      "version": "1.3",
+      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.3.rpk",
+      "versionCode": 130,
+      "updatelogs": [
+        {
+          "version": "1.3",
+          "content": "完美网易云 1.3 更新：新增更多页左上角退出按钮（删后台）；下载按钮改为醒目红色下载按钮；优化点击与页面切换过渡。"
+        }
+      ]
     },
     "xmrw5": {
-      "version": "1.2",
-      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.2.rpk",
-      "versionCode": 120
+      "version": "1.3",
+      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.3.rpk",
+      "versionCode": 130,
+      "updatelogs": [
+        {
+          "version": "1.3",
+          "content": "完美网易云 1.3 更新：新增更多页左上角退出按钮（删后台）；下载按钮改为醒目红色下载按钮；优化点击与页面切换过渡。"
+        }
+      ]
     },
     "xmrw6": {
-      "version": "1.2",
-      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.2.rpk",
-      "versionCode": 120
+      "version": "1.3",
+      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.3.rpk",
+      "versionCode": 130,
+      "updatelogs": [
+        {
+          "version": "1.3",
+          "content": "完美网易云 1.3 更新：新增更多页左上角退出按钮（删后台）；下载按钮改为醒目红色下载按钮；优化点击与页面切换过渡。"
+        }
+      ]
     },
     "xmws5": {
-      "version": "1.2",
-      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.2.rpk",
-      "versionCode": 120
+      "version": "1.3",
+      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.3.rpk",
+      "versionCode": 130,
+      "updatelogs": [
+        {
+          "version": "1.3",
+          "content": "完美网易云 1.3 更新：新增更多页左上角退出按钮（删后台）；下载按钮改为醒目红色下载按钮；优化点击与页面切换过渡。"
+        }
+      ]
     },
     "xmws4": {
-      "version": "1.2",
-      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.2.rpk",
-      "versionCode": 120
+      "version": "1.3",
+      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.3.rpk",
+      "versionCode": 130,
+      "updatelogs": [
+        {
+          "version": "1.3",
+          "content": "完美网易云 1.3 更新：新增更多页左上角退出按钮（删后台）；下载按钮改为醒目红色下载按钮；优化点击与页面切换过渡。"
+        }
+      ]
     },
     "xmws541": {
-      "version": "1.2",
-      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.2.rpk",
-      "versionCode": 120
+      "version": "1.3",
+      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.3.rpk",
+      "versionCode": 130,
+      "updatelogs": [
+        {
+          "version": "1.3",
+          "content": "完美网易云 1.3 更新：新增更多页左上角退出按钮（删后台）；下载按钮改为醒目红色下载按钮；优化点击与页面切换过渡。"
+        }
+      ]
     },
     "xmws441": {
-      "version": "1.2",
-      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.2.rpk",
-      "versionCode": 120
+      "version": "1.3",
+      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.3.rpk",
+      "versionCode": 130,
+      "updatelogs": [
+        {
+          "version": "1.3",
+          "content": "完美网易云 1.3 更新：新增更多页左上角退出按钮（删后台）；下载按钮改为醒目红色下载按钮；优化点击与页面切换过渡。"
+        }
+      ]
     },
     "xmws4xring": {
-      "version": "1.2",
-      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.2.rpk",
-      "versionCode": 120
+      "version": "1.3",
+      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.3.rpk",
+      "versionCode": 130,
+      "updatelogs": [
+        {
+          "version": "1.3",
+          "content": "完美网易云 1.3 更新：新增更多页左上角退出按钮（删后台）；下载按钮改为醒目红色下载按钮；优化点击与页面切换过渡。"
+        }
+      ]
     },
     "xmws3": {
-      "version": "1.2",
-      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.2.rpk",
-      "versionCode": 120
+      "version": "1.3",
+      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.3.rpk",
+      "versionCode": 130,
+      "updatelogs": [
+        {
+          "version": "1.3",
+          "content": "完美网易云 1.3 更新：新增更多页左上角退出按钮（删后台）；下载按钮改为醒目红色下载按钮；优化点击与页面切换过渡。"
+        }
+      ]
     }
   },
   "ext": {}
