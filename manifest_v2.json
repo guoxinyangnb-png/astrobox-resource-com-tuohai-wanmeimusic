@@ -33,68 +33,68 @@
   ],
   "downloads": {
     "xmrw5xring": {
-      "version": "1.7",
-      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.7.rpk",
-      "versionCode": 170,
+      "version": "1.9",
+      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.9.rpk",
+      "versionCode": 190,
       "updatelogs": [
         {
-          "version": "1.7",
-          "content": "**完美网易云 1.7 更新说明**\n\n- 修复 Redmi Watch 机型中文输入法无法使用的问题，中文拼音输入恢复正常。\n- 优化输入法候选排序：常用词、常用字优先显示，生僻词靠后。\n- 优化激活页二维码展示：完整居中、更清晰，扫码更稳定。\n- 适配小米手表 S5 圆屏：优化搜索页与激活页的按钮位置，操作更顺手。\n- 修复 S5 圆屏左上角“退出”按钮点击无反应的问题。\n- 优化页面切换与整体稳定性，提升日常使用体验。"
+          "version": "1.9",
+          "content": "完美网易云 1.9 更新\n- 激活页不再显示二维码，改为展示 QQ 群 1121454849，用户可获取激活码。\n- 本次更新后必须重新激活；\n- 修复 Redmi Watch 6 安装后重启的问题。\n- 其余功能保持不变。"
         }
       ]
     },
     "xmrw5": {
-      "version": "1.7",
-      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.7.rpk",
-      "versionCode": 170,
+      "version": "1.9",
+      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.9.rpk",
+      "versionCode": 190,
       "updatelogs": [
         {
-          "version": "1.7",
-          "content": "**完美网易云 1.7 更新说明**\n\n- 修复 Redmi Watch 机型中文输入法无法使用的问题，中文拼音输入恢复正常。\n- 优化输入法候选排序：常用词、常用字优先显示，生僻词靠后。\n- 优化激活页二维码展示：完整居中、更清晰，扫码更稳定。\n- 适配小米手表 S5 圆屏：优化搜索页与激活页的按钮位置，操作更顺手。\n- 修复 S5 圆屏左上角“退出”按钮点击无反应的问题。\n- 优化页面切换与整体稳定性，提升日常使用体验。"
+          "version": "1.9",
+          "content": "完美网易云 1.9 更新\n- 激活页不再显示二维码，改为展示 QQ 群 1121454849，用户可获取激活码。\n- 本次更新后必须重新激活；\n- 修复 Redmi Watch 6 安装后重启的问题。\n- 其余功能保持不变。"
         }
       ]
     },
     "xmrw6": {
-      "version": "1.7",
-      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.7.rpk",
-      "versionCode": 170,
+      "version": "1.9",
+      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.9.rpk",
+      "versionCode": 190,
       "updatelogs": [
         {
-          "version": "1.7",
-          "content": "**完美网易云 1.7 更新说明**\n\n- 修复 Redmi Watch 机型中文输入法无法使用的问题，中文拼音输入恢复正常。\n- 优化输入法候选排序：常用词、常用字优先显示，生僻词靠后。\n- 优化激活页二维码展示：完整居中、更清晰，扫码更稳定。\n- 适配小米手表 S5 圆屏：优化搜索页与激活页的按钮位置，操作更顺手。\n- 修复 S5 圆屏左上角“退出”按钮点击无反应的问题。\n- 优化页面切换与整体稳定性，提升日常使用体验。"
+          "version": "1.9",
+          "content": "完美网易云 1.9 更新\n- 激活页不再显示二维码，改为展示 QQ 群 1121454849，用户可获取激活码。\n- 本次更新后必须重新激活；\n- 修复 Redmi Watch 6 安装后重启的问题。\n- 其余功能保持不变。"
         }
       ]
     },
     "xmws5": {
-      "version": "1.7",
-      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.7.rpk",
-      "versionCode": 170,
+      "version": "1.9",
+      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.9.rpk",
+      "versionCode": 190,
       "updatelogs": [
         {
-          "version": "1.7",
-          "content": "**完美网易云 1.7 更新说明**\n\n- 修复 Redmi Watch 机型中文输入法无法使用的问题，中文拼音输入恢复正常。\n- 优化输入法候选排序：常用词、常用字优先显示，生僻词靠后。\n- 优化激活页二维码展示：完整居中、更清晰，扫码更稳定。\n- 适配小米手表 S5 圆屏：优化搜索页与激活页的按钮位置，操作更顺手。\n- 修复 S5 圆屏左上角“退出”按钮点击无反应的问题。\n- 优化页面切换与整体稳定性，提升日常使用体验。"
+          "version": "1.9",
+          "content": "完美网易云 1.9 更新\n- 激活页不再显示二维码，改为展示 QQ 群 1121454849，用户可获取激活码。\n- 本次更新后必须重新激活；\n- 修复 Redmi Watch 6 安装后重启的问题。\n- 其余功能保持不变。"
         }
       ]
     },
     "xmws4": {
-      "version": "1.7",
-      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.7.rpk",
-      "versionCode": 170,
+      "version": "1.9",
+      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.9.rpk",
+      "versionCode": 190,
       "updatelogs": [
         {
-          "version": "1.7",
-          "content": "**完美网易云 1.7 更新说明**\n\n- 修复 Redmi Watch 机型中文输入法无法使用的问题，中文拼音输入恢复正常。\n- 优化输入法候选排序：常用词、常用字优先显示，生僻词靠后。\n- 优化激活页二维码展示：完整居中、更清晰，扫码更稳定。\n- 适配小米手表 S5 圆屏：优化搜索页与激活页的按钮位置，操作更顺手。\n- 修复 S5 圆屏左上角“退出”按钮点击无反应的问题。\n- 优化页面切换与整体稳定性，提升日常使用体验。"
+          "version": "1.9",
+          "content": "完美网易云 1.9 更新\n- 激活页不再显示二维码，改为展示 QQ 群 1121454849，用户可获取激活码。\n- 本次更新后必须重新激活；\n- 修复 Redmi Watch 6 安装后重启的问题。\n- 其余功能保持不变。"
         }
       ]
     },
     "xmws4xring": {
-      "version": "1.7",
-      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.7.rpk",
-      "versionCode": 170,
+      "version": "1.9",
+      "file_name": "downloads/完美网易云-Redmi-Watch-6-1.9.rpk",
+      "versionCode": 190,
       "updatelogs": [
         {
-          "version": "1.7",
-          "content": "**完美网易云 1.7 更新说明**\n\n- 修复 Redmi Watch 机型中文输入法无法使用的问题，中文拼音输入恢复正常。\n- 优化输入法候选排序：常用词、常用字优先显示，生僻词靠后。\n- 优化激活页二维码展示：完整居中、更清晰，扫码更稳定。\n- 适配小米手表 S5 圆屏：优化搜索页与激活页的按钮位置，操作更顺手。\n- 修复 S5 圆屏左上角“退出”按钮点击无反应的问题。\n- 优化页面切换与整体稳定性，提升日常使用体验。"
+          "version": "1.9",
+          "content": "完美网易云 1.9 更新\n- 激活页不再显示二维码，改为展示 QQ 群 1121454849，用户可获取激活码。\n- 本次更新后必须重新激活；\n- 修复 Redmi Watch 6 安装后重启的问题。\n- 其余功能保持不变。"
         }
       ]
     }
