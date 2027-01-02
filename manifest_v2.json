@@ -33,9 +33,9 @@
   ],
   "downloads": {
     "xmrw5xring": {
-      "version": "3.0",
-      "file_name": "downloads/更好的网易云-快应用-Redmi-Watch-6-3.0.rpk",
-      "versionCode": 300,
+      "version": "4.0",
+      "file_name": "downloads/更好的网易云-Redmi-Watch-6-4.0.rpk",
+      "versionCode": 400,
       "updatelogs": [
         {
           "version": "2.4",
@@ -52,9 +52,9 @@
       ]
     },
     "xmrw5": {
-      "version": "3.0",
-      "file_name": "downloads/更好的网易云-快应用-Redmi-Watch-6-3.0.rpk",
-      "versionCode": 300,
+      "version": "4.0",
+      "file_name": "downloads/更好的网易云-Redmi-Watch-6-4.0.rpk",
+      "versionCode": 400,
       "updatelogs": [
         {
           "version": "2.4",
@@ -71,9 +71,9 @@
       ]
     },
     "xmrw6": {
-      "version": "3.0",
-      "file_name": "downloads/更好的网易云-快应用-Redmi-Watch-6-3.0.rpk",
-      "versionCode": 300,
+      "version": "4.0",
+      "file_name": "downloads/更好的网易云-Redmi-Watch-6-4.0.rpk",
+      "versionCode": 400,
       "updatelogs": [
         {
           "version": "2.4",
@@ -90,9 +90,9 @@
       ]
     },
     "xmws5": {
-      "version": "3.0",
-      "file_name": "downloads/更好的网易云-快应用-Redmi-Watch-6-3.0.rpk",
-      "versionCode": 300,
+      "version": "4.0",
+      "file_name": "downloads/更好的网易云-Redmi-Watch-6-4.0.rpk",
+      "versionCode": 400,
       "updatelogs": [
         {
           "version": "2.4",
@@ -109,9 +109,9 @@
       ]
     },
     "xmws4": {
-      "version": "3.0",
-      "file_name": "downloads/更好的网易云-快应用-Redmi-Watch-6-3.0.rpk",
-      "versionCode": 300,
+      "version": "4.0",
+      "file_name": "downloads/更好的网易云-Redmi-Watch-6-4.0.rpk",
+      "versionCode": 400,
       "updatelogs": [
         {
           "version": "2.4",
@@ -130,9 +130,9 @@
   },
   "ext": {
     "forceUpdate": {
-      "version": "3.0",
+      "version": "4.0",
       "strategy": "prompt",
-      "reason": "修复新版本AstroBox无法下载问题！（严重bug）"
+      "reason": "修复了部分机型的黑屏或是卡第一屏的严重问题！这是一个很影响体验的bug所以建议全部更新，AstroBox已经修复了资源无法安装的问题，可以放心安装谢谢"
     }
   }
 }
