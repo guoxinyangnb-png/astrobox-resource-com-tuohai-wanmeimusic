@@ -132,7 +132,7 @@
     "forceUpdate": {
       "version": "4.0",
       "strategy": "prompt",
-      "reason": "修复了部分机型的黑屏或是卡第一屏的严重问题！这是一个很影响体验的bug所以建议全部更新，AstroBox已经修复了资源无法安装的问题，可以放心安装谢谢"
+      "reason": "修复了部分机型卡在第一屏和黑屏的一个 bug，强烈建议所有人更新（AstroBox已修复无法下载该资源的BUG）"
     }
   }
 }
